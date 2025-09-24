@@ -1,0 +1,115 @@
+
+{
+  "categories": [
+    {
+      "id": "cspm_exec",
+      "name": "CSPM Executive Dashboard",
+      "widgets": [
+        {
+          "id": "w1",
+          "name": "Risk Overview",
+          "text": "This widget shows risk summary across all resources."
+        },
+        {
+          "id": "w2",
+          "name": "Compliance Status",
+          "text": "Displays compliance coverage against standards."
+        },
+        {
+          "id": "w3",
+          "name": "Policy Violations",
+          "text": "Lists current policy violations by severity."
+        }
+      ]
+    },
+    {
+      "id": "cwpp",
+      "name": "CWPP Dashboard",
+      "widgets": [
+        {
+          "id": "w4",
+          "name": "Workload Security",
+          "text": "Highlights vulnerabilities in running workloads."
+        },
+        {
+          "id": "w5",
+          "name": "Attack Detection",
+          "text": "Shows detected attacks across containers and VMs."
+        },
+        {
+          "id": "w6",
+          "name": "Runtime Protection",
+          "text": "Monitors real-time threats and anomalies."
+        }
+      ]
+    },
+    {
+      "id": "registry_scan",
+      "name": "Registry Scan",
+      "widgets": [
+        {
+          "id": "w7",
+          "name": "Image Vulnerabilities",
+          "text": "Displays vulnerabilities found in container images."
+        },
+        {
+          "id": "w8",
+          "name": "License Compliance",
+          "text": "Lists open-source license compliance issues."
+        },
+        {
+          "id": "w9",
+          "name": "Malware Detection",
+          "text": "Scans container images for potential malware."
+        }
+      ]
+    }
+  ],
+  "allWidgets": [
+    {
+      "id": "w1",
+      "name": "Risk Overview",
+      "text": "This widget shows risk summary across all resources."
+    },
+    {
+      "id": "w2",
+      "name": "Compliance Status",
+      "text": "Displays compliance coverage against standards."
+    },
+    {
+      "id": "w3",
+      "name": "Policy Violations",
+      "text": "Lists current policy violations by severity."
+    },
+    {
+      "id": "w4",
+      "name": "Workload Security",
+      "text": "Highlights vulnerabilities in running workloads."
+    },
+    {
+      "id": "w5",
+      "name": "Attack Detection",
+      "text": "Shows detected attacks across containers and VMs."
+    },
+    {
+      "id": "w6",
+      "name": "Runtime Protection",
+      "text": "Monitors real-time threats and anomalies."
+    },
+    {
+      "id": "w7",
+      "name": "Image Vulnerabilities",
+      "text": "Displays vulnerabilities found in container images."
+    },
+    {
+      "id": "w8",
+      "name": "License Compliance",
+      "text": "Lists open-source license compliance issues."
+    },
+    {
+      "id": "w9",
+      "name": "Malware Detection",
+      "text": "Scans container images for potential malware."
+    }
+  ]
+}
